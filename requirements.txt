@@ -1,0 +1,24 @@
+# Required dependencies for running S&P 500 forecasting experiments locally
+
+# Data handling and visualization
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.5
+
+# Machine learning and statistics
+scikit-learn>=1.2
+statsmodels>=0.13
+
+# Time series forecasting libraries
+statsforecast>=1.5.0   # classic statistical models (ARIMA, ETS, etc.)
+neuralforecast>=1.6.0   # Nixtla neural models like NBEATS, N-HiTS, TSMixer, TiDE
+
+# Deep learning backend
+torch>=1.13
+pytorch-lightning>=2.0
+
+# Data download
+yfinance>=0.2
+
+# Notebook support (optional)
+jupyterlab>=4.0
